@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://imgolamrabbani.github.io/liteforge/sitemap.xml
